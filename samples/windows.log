@@ -1,0 +1,6 @@
+{"time": "2026-12-20T10:00:00Z", "event_id": 4625, "user": "user0", "src_ip": "10.0.0.50"}
+{"time": "2026-12-20T10:00:01Z", "event_id": 4625, "user": "user1", "src_ip": "10.0.0.50"}
+{"time": "2026-12-20T10:00:02Z", "event_id": 4625, "user": "user2", "src_ip": "10.0.0.50"}
+{"time": "2026-12-20T10:00:03Z", "event_id": 4625, "user": "user3", "src_ip": "10.0.0.50"}
+{"time": "2026-12-20T10:00:04Z", "event_id": 4625, "user": "user4", "src_ip": "10.0.0.50"}
+{"time": "2026-12-20T10:00:30Z", "event_id": 4728, "user": "temp01", "group": "Domain Admins", "host": "DC01"}
