@@ -1,0 +1,6 @@
+{"id": "DF-003", "title": "Path traversal or SQL injection attempt", "level": "high", "mitre": "T1190", "source": "web",
+ "where": {"path": "\\.\\./|%2e%2e|union(\\s|\\+|%20)+select"},
+ "tests": {
+  "match": ["198.51.100.7 - - [20/Dec/2026:10:00:01 +0000] \"GET /download?file=../../etc/passwd HTTP/1.1\" 400 120"],
+  "no_match": ["198.51.100.7 - - [20/Dec/2026:10:00:01 +0000] \"GET /index.html HTTP/1.1\" 200 120"]
+ }}
