@@ -1,0 +1,6 @@
+{"id": "DF-006", "title": "User added to privileged AD group", "level": "critical", "mitre": "T1098", "source": "windows",
+ "where": {"event_id": "^(4728|4732|4756)$", "group": "admins|administrators"}, "group_by": "host",
+ "tests": {
+  "match": ["{\"time\": \"2026-12-20T10:00:30Z\", \"event_id\": 4728, \"user\": \"temp01\", \"group\": \"Domain Admins\", \"host\": \"DC01\"}"],
+  "no_match": ["{\"time\": \"2026-12-20T10:00:30Z\", \"event_id\": 4728, \"user\": \"temp01\", \"group\": \"Printers\", \"host\": \"DC01\"}"]
+ }}
