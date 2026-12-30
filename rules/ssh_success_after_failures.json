@@ -1,0 +1,16 @@
+{"id": "DF-002", "title": "SSH login after repeated failures", "level": "critical", "mitre": "T1078", "source": "auth",
+ "where": {"action": "^accepted$"}, "window": 120,
+ "after": {"where": {"action": "^failed$"}, "count": 5},
+ "tests": {
+  "match": [
+   "Dec 20 10:00:00 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:01 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:02 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:03 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:04 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:10 srv sshd[101]: Accepted password for root from 203.0.113.5 port 5000 ssh2"
+  ],
+  "no_match": [
+   "Dec 20 10:00:10 srv sshd[101]: Accepted password for root from 203.0.113.5 port 5000 ssh2"
+  ]
+ }}
