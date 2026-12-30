@@ -1,0 +1,14 @@
+{"id": "DF-001", "title": "SSH brute force", "level": "high", "mitre": "T1110", "source": "auth",
+ "where": {"action": "^failed$"}, "count": 5, "window": 60,
+ "tests": {
+  "match": [
+   "Dec 20 10:00:00 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:01 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:02 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:03 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2",
+   "Dec 20 10:00:04 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2"
+  ],
+  "no_match": [
+   "Dec 20 10:00:00 srv sshd[101]: Failed password for root from 203.0.113.5 port 5000 ssh2"
+  ]
+ }}
